@@ -10,9 +10,9 @@ Issues can be created in the following ways:
 2. Install the plugin and link your GitHub profile with VSCode
 3.  Press `Ctrl+P` to open the Command Pallete
 4. Type in `> create issue`. The first suggestion will be 'GitHub Issues: Create Issue From Selection'
- ![[Pasted image 20221103150943.png]]
+ ![[img/Pasted image 20221103150943.png]]
 6. Click on the gear icon on the right
-![[Pasted image 20221103151123.png]]
+![[img/Pasted image 20221103151123.png]]
 8. Double-click on **Keybinding** 
 9. Choose a suitable keybinding for this action. I chose `Ctrl+K I`
 10. Done!
