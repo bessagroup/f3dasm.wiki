@@ -13,3 +13,5 @@ Note that images you can not attach images to wiki pages from the browser.
 3. Open Obsidian and open the repo folder as a vault
 4. When you have made changes or added pages, you can commit directly to the main branch
 Images are located in the `/img/` folder and can be linked to documents in the following way `![[img/image.png]]`
+
+
