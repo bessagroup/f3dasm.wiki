@@ -41,29 +41,25 @@ Software development is often not linear:
 
 The strength of version control is that it permits the researcher to **isolate different tracks of work**, which can later be merged to create a composite version that contains all changes.
 
-A group of commits that create a si
-reall
-ngle narrative are called a **branch**. There are different branching strategies, but it is useful to think that a branch tells the story of a feature, e.g. “fast sequence extraction” or “Python interface” or “fixing bug in matrix inversion algorithm”.
+A group of commits that create a single narrative are called a **branch**. There are different branching strategies, but it is useful to think that a branch tells the story of a feature, e.g. “fast sequence extraction” or “Python interface” or “fixing bug in matrix inversion algorithm”.
 
 ![Git branching visualization](https://coderefinery.github.io/git-intro/_images/octopus.jpeg)
 _image source: [Twitter](https://coderefinery.github.io/git-intro/_images/octopus.jpeg)_
 
 _source: [Coderefinery: branches](https://coderefinery.github.io/git-intro/branches/)_
 
-
-
 ## Recommended branching strategy
 
-![[gitbranching.png]]
+![[img/gitbranching.png]]
 Each of the open circles is a commit.
 
 In the above image, there are 3 type of branches:  
 * the main branch (`main`); the stable version of the software. Each commit is labeled with a version  (e.g. `v1.0`)
-* pull-request branches (  `PR-v2.0` and `PR-v3.0`); the development branch for the target version
+* pull-request branches (  `pr/v2.0` and `pr/v3.0`); the development branch for the target version
 * feature branches (`feature1, feature2, feature3`); work-branches for implementing features
 
 The full cirlces represent pull-requests. There are three types of pull requests
-* **Blue**: Pull request to pull-request branch (`PR-vX.X`)
+* **Blue**: Pull request to pull-request branch (`pr/vX.X`)
 * **Black**: Pull request to `main` branch
 * **Pink**: Hotfix; direct commit on `main` branch _(Technically not a pull-request)_
 
@@ -71,29 +67,26 @@ The full cirlces represent pull-requests. There are three types of pull requests
 
 ###  `main` branch
 
-e
+explanation of main branch
 
+### `pr/vX.X` branch
 
-
-
-### `PR-vX.X` branch
-
-explanation
+pull-request branch
 
 ### `feature` branches
 
-explanation
+feature branches
 
 ## Pull requests
 
-### Blue circle: From `feature` to `PR-vX.X`
+### Blue circle: From `feature` to `pr/vX.X`
 
-explanation
+explanation of checks that are done with this pull request
 
-### Black circle: from `PR-vX.X` to `main`
+### Black circle: from `pr/vX.X` to `main`
 
-explanation
+explanation of checks that are done with this pull request
 
 ### Pink circle: hotfix 
 
-explanation
+explanation of checks that are done with this pull request
