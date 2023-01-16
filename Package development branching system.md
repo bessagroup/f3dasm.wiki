@@ -1,4 +1,4 @@
-## Recommended branching strategy
+## Branching strategy
 
 ![[img/gitbranching.png]]
 Each of the open circles is a commit.

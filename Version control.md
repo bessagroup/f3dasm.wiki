@@ -123,7 +123,7 @@ A pull request (PR) is a feature from GitHub that allows users to submit changes
 
 When a user creates a pull request, they are proposing changes to the codebase and asking the project maintainers and developers to review and merge the changes into the main branch. The maintainers can then review the changes, discuss them with the contributor, and either merge the changes or request additional changes before merging.
 
-Pull requests can be a useful tool for code review, testing, and collaboration on open-source projects. They can also be used to submit bug fixes, propose new features, or make other changes to the codebase. For `f3dasm`, a PR is required and certain (automatic) [[checks]] are done before merging. 
+Pull requests can be a useful tool for code review, testing, and collaboration on open-source projects. They can also be used to submit bug fixes, propose new features, or make other changes to the codebase. For `f3dasm`, a PR is required and certain (automatic) [[Pull request checks]] are done before merging. 
 
 ## Sources
 * A prerequisite to work with `f3dasm` is some knowledge about git. Please read the
